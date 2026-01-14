@@ -1,0 +1,8 @@
+{
+  "name": "Project A.R.I.A.",
+  "description": "A Jarvis-like AI Secretary for a Level 1 Nuclear Engineering student, designed to optimize time, money, and health. It functions as a 'Nuclear Control Room' for life management with strict, precise protocols.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
